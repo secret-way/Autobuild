@@ -1,0 +1,1 @@
+game:GetService("Players").LocalPlayer:Kick("Удaли рoблoкc cын шлюxи, и больше в него никогда не возвращайся")
